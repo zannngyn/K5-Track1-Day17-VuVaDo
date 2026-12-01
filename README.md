@@ -184,7 +184,7 @@ Interview Record: [interview/2A202603888-notes.md](interview/2A202603888-notes.m
 
 | Ai dùng | AI giúp gì | Điểm sai hoặc hời hợt | Nhóm đã tự sửa thế nào |
 | :--- | :--- | :--- | :--- |
-| Cả team | Viết lại câu chữ Chặng 1 và Chặng 2 cho rõ hơn (tách câu dài, bỏ từ đệm). Nội dung giả thuyết và câu hỏi do nhóm viết | AI đổi nghĩa 2 chỗ: "estimate" thành "hạn chót dự đoán", và viết lại Parking Lot #4 | [Nhóm ghi đã giữ hay sửa lại 2 chỗ này] |
+| Cả team | Viết lại câu chữ Chặng 1 và Chặng 2 cho rõ hơn (tách câu dài, bỏ từ đệm). Nội dung giả thuyết và câu hỏi do nhóm viết | AI đổi nghĩa 2 chỗ: "estimate" thành "hạn chót dự đoán", và viết lại Parking Lot #4 | Nhóm đã đối chiếu và giữ lại cả 2 chỗ |
 | Cả team | Rà câu hỏi dẫn dắt trong guide, chỉ ra 2 câu chưa neo vào "lần gần nhất" | | Nhóm chờ phỏng vấn xong mới sửa. Cả 2 câu (Big 3 câu 2 và câu 3) đã được sửa trong guide phiên bản cuối, dựa trên buổi phỏng vấn P2 |
 | Cả team | Dựng khung repo, khung Interview Record và Practice Reflection. AI không tạo interview data hay quote | | |
 | Đinh Lê Thịnh | Nhờ AI tổng hợp note và soạn bản nháp reflection cá nhân từ transcript đã cung cấp | Nhãn diễn giả trong transcript không chuẩn; một số câu không rõ nghĩa, thiếu mốc thời gian chi tiết | Đã kiểm tra file và phân vai theo mạch hỏi–đáp. Reflection bám lời kể đã ghi, tách nhận định khỏi bằng chứng; các chỗ chưa rõ được giữ là giới hạn, không bổ sung sự kiện hay kết luận đã xác nhận giả thuyết |
