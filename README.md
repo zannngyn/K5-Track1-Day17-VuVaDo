@@ -127,9 +127,20 @@ Nếu trả lời "Không": báo giảng viên để đổi cặp.
 3. Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?
 
 ### Đinh Lê Thịnh (2A202603953)
-1. Câu hỏi nào đã giúp user kể một tình huống cụ thể?
-2. Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?
-3. Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?
+
+1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?**
+
+   Mình nhận ra việc có ghi chú rồi quên chưa đủ để kết luận người dùng gặp vấn đề sót việc. P2 nói “cái gì quan trọng thì mình cũng sắp xếp hết rồi”, còn phần quên được kể là vài ý trong bài học. Điều này khiến mình nghiêng về B: người dùng có thể đã có cách giữ những thông tin quan trọng, còn ghi chú bị quên chưa chắc gây hậu quả đáng kể. Tuy nhiên, mình chưa hỏi được một việc cụ thể và chưa biết cách sắp xếp thực tế, nên đây chỉ là dấu hiệu cần kiểm tra tiếp, chưa đủ xác nhận B hay bác bỏ A. Mình cũng cần phân biệt ghi chú kiến thức với ghi chú chứa việc cần làm có hạn.
+
+2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?**
+
+   Câu “cái lần gần nhất mà bạn tự mở lại những thứ mà bạn ghi vội là lúc nào?” giúp P2 nhắc đến việc mở lại bài học hôm trước. Đây là chỗ gần với tình huống cụ thể nhất, nhưng mình chưa hỏi tiếp đó là bài nào, đã ghi ở đâu, vì sao mở lại và mất bao lâu để tìm. Mình đã đưa sẵn hai hướng trả lời trong câu “bạn có hay tìm lại nó hay là thường sẽ quên luôn”; câu hỏi về tác động “nguy hiểm hơn” cũng có nguy cơ khiến người dùng tìm một hậu quả lớn hơn thực tế. Tín hiệu mình bỏ lỡ là việc P2 để thông tin quan trọng ở “một chỗ đặc biệt”: đáng lẽ cần hỏi một ví dụ gần nhất để hiểu cách họ đang tự giải quyết. Khi P2 không nhớ ghi chú đã bỏ quên, mình lại tự giải thích thay vì chuyển sang hỏi một ghi chú gần đây còn nhớ được.
+
+3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?**
+
+   Mình sẽ sàng lọc người đã thực sự ghi vội một việc cần làm khi đang bận rồi phải tìm lại trong 7 ngày gần đây, thay vì chỉ dựa vào việc họ có thói quen ghi chú. Với P2, mình sẽ hỏi: “Lần gần nhất bạn để riêng một việc quan trọng là việc gì? Hôm đó bạn ghi ở đâu, rồi làm thế nào để nhớ và xử lý đúng lúc?” Sau đó lần theo các bước bằng “Chuyện gì xảy ra tiếp theo?”, “Bạn mất bao lâu để tìm?” và “Việc đó cuối cùng có làm kịp không?”. Nếu có quên hoặc trễ, mình sẽ hỏi ai bị ảnh hưởng và họ đã làm gì để khắc phục; nếu không, mình sẽ tìm hiểu cách hiện tại giúp họ tránh sót. Mình sẽ ghi cả bằng chứng trái giả thuyết và chỉ kết luận trong phạm vi những tình huống đã nghe, không coi lời khen hay ý định dùng là bằng chứng, cũng không kết luận “đã validated” từ vài cuộc phỏng vấn.
+
+   Căn cứ: [Interview Record của buổi phỏng vấn](interview/2A202603953-notes.md).
 
 ### Lê Quân Bảo (2A202603888)
 1. Câu hỏi nào đã giúp user kể một tình huống cụ thể?
@@ -143,4 +154,4 @@ Nếu trả lời "Không": báo giảng viên để đổi cặp.
 | [Tên thành viên] | Viết lại câu chữ Chặng 1 và Chặng 2 cho rõ hơn (tách câu dài, bỏ từ đệm). Nội dung giả thuyết và câu hỏi do nhóm viết | AI đổi nghĩa 2 chỗ: "estimate" thành "hạn chót dự đoán", và viết lại Parking Lot #4 | [Nhóm ghi đã giữ hay sửa lại] |
 | [Tên thành viên] | Rà câu hỏi dẫn dắt trong guide, chỉ ra 2 câu chưa neo vào "lần gần nhất" | | [Nhóm ghi đã xử lý thế nào] |
 | [Tên thành viên] | Dựng khung repo, khung Interview Record và Practice Reflection. AI không tạo interview data, quote hay reflection | | |
-| | | | |
+| Đinh Lê Thịnh | Nhờ AI tổng hợp note và soạn bản nháp reflection cá nhân từ transcript đã cung cấp | Nhãn diễn giả trong transcript không chuẩn; một số câu không rõ nghĩa, thiếu mốc thời gian chi tiết | Đã kiểm tra file và phân vai theo mạch hỏi–đáp. Reflection bám lời kể đã ghi, tách nhận định khỏi bằng chứng; các chỗ chưa rõ được giữ là giới hạn, không bổ sung sự kiện hay kết luận đã xác nhận giả thuyết |
