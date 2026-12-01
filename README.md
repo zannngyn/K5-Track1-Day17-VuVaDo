@@ -122,9 +122,19 @@ Nếu trả lời "Không": báo giảng viên để đổi cặp.
 ## 4. Practice Reflection
 
 ### Nguyễn Thế Văn (2A202603474)
+
+Interview Record: [interview/2A202603474-notes.md](interview/2A202603474-notes.md)
+
 1. Câu hỏi nào đã giúp user kể một tình huống cụ thể?
+   Câu "lần gần nhất mà bạn mở lại những thứ đấy là lúc nào và lúc đấy lý do tại sao" (02:54). P1 kể được lúc mở lại và lý do: rảnh, chợt nhớ còn mấy bài đã gửi mà chưa đọc. Câu "tại sao bạn lại chọn cái cách ghi đấy" (00:47) cũng giúp P1 nói rõ lý do chọn tự share cho mình: share trong cùng app thì xong luôn, không phải copy link sang app khác.
+
 2. Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?
+    phương án "copy link dán vào note" (00:47), cách tìm lại "mở messenger xong rồi tìm cái tin nhắn" (01:07), và "đặt một cái reminder" (01:27). Ở 01:07, P1 chỉ đáp "Đúng rồi", nên đó là lời của mình chứ không phải hành vi P1 tự kể. Mình cũng gộp câu sàng lọc với câu mở chuyện. Khi P1 kể chuyện lưu bài để đọc sau, không phải việc cần làm, mình không kéo lại về một lần lưu việc cần làm. Mình không hỏi ngày giờ cụ thể, hỏi tần suất chung chung ở 01:46, bỏ lỡ tín hiệu "trôi dần" ở 02:45, hỏi giả định ở 03:14 và quên xin liên lạc cho Ngày 19. Lần sau mình sẽ hỏi mở, để user tự kể từng bước, và neo vào một lần có ngày cụ thể.
+
 3. Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?
+   - Tách câu sàng lọc khỏi story opener. Thêm một câu kéo lại khi user kể chuyện không phải việc cần làm: "Còn lần gần nhất bạn ghi vội một việc mình phải làm thì sao?"
+   - Thêm probe hỏi thời điểm ngay sau story opener: "Hôm đó là ngày nào?"
+   - Thêm probe khi user nhắc tới việc ghi chú bị trôi hay bị lẫn: "Lần gần nhất bạn lướt mà không tìm thấy là khi nào? Lúc đó bạn làm gì?"
 
 ### Đinh Lê Thịnh (2A202603953)
 
@@ -153,5 +163,7 @@ Nếu trả lời "Không": báo giảng viên để đổi cặp.
 | :--- | :--- | :--- | :--- |
 | [Tên thành viên] | Viết lại câu chữ Chặng 1 và Chặng 2 cho rõ hơn (tách câu dài, bỏ từ đệm). Nội dung giả thuyết và câu hỏi do nhóm viết | AI đổi nghĩa 2 chỗ: "estimate" thành "hạn chót dự đoán", và viết lại Parking Lot #4 | [Nhóm ghi đã giữ hay sửa lại] |
 | [Tên thành viên] | Rà câu hỏi dẫn dắt trong guide, chỉ ra 2 câu chưa neo vào "lần gần nhất" | | [Nhóm ghi đã xử lý thế nào] |
-| [Tên thành viên] | Dựng khung repo, khung Interview Record và Practice Reflection. AI không tạo interview data, quote hay reflection | | |
+| [Tên thành viên] | Dựng khung repo, khung Interview Record và Practice Reflection. AI không tạo interview data hay quote | | |
 | Đinh Lê Thịnh | Nhờ AI tổng hợp note và soạn bản nháp reflection cá nhân từ transcript đã cung cấp | Nhãn diễn giả trong transcript không chuẩn; một số câu không rõ nghĩa, thiếu mốc thời gian chi tiết | Đã kiểm tra file và phân vai theo mạch hỏi–đáp. Reflection bám lời kể đã ghi, tách nhận định khỏi bằng chứng; các chỗ chưa rõ được giữ là giới hạn, không bổ sung sự kiện hay kết luận đã xác nhận giả thuyết |
+| Nguyễn Thế Văn | Trích lời P1 từ transcript vào Interview Record kèm mốc thời gian, nháp cột diễn giải, liệt kê các chỗ hỏi dẫn dắt. | | Văn nghe lại bản ghi, sửa thông tin consent, tiêu chí tuyển, thời lượng và ghi chú Chặng 4. |
+| | | | |
