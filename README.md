@@ -66,11 +66,15 @@ Solution Parking Lot:
 
 | Chỗ sửa | Trước | Sau | Vì sao (dựa trên buổi phỏng vấn nào) |
 | :--- | :--- | :--- | :--- |
-| [Nhóm điền sau Chặng 4] | | | |
-
-Gợi ý cần kiểm chứng qua phỏng vấn, chỉ áp dụng nếu buổi phỏng vấn cho thấy đúng là có vấn đề:
-- Big 3 câu 3, vế "có loại ghi chú nào bạn lưu xong rồi gần như không mở lại" hỏi khái quát thói quen, không neo vào một lần cụ thể.
-- Big 3 câu 2, vế "nếu chưa thì nhờ đâu bạn không bị sót" dễ khiến user tự giải thích chung chung.
+| Recruitment check và story opener | Một số buổi gộp câu sàng lọc với câu mở chuyện thành một câu dài | Tách riêng: hỏi sàng lọc trước, user trả lời "có" rồi mới hỏi story opener | P1 (Văn): câu gộp khiến P1 kể chuyện lưu bài để đọc sau, không phải việc cần làm, và mình không kéo lại được |
+| Probe sau story opener | Không có | Thêm "Hôm đó là ngày nào?" | Cả P1, P2, P3 đều không neo được câu chuyện vào một ngày cụ thể |
+| Câu kéo lại khi user lệch chủ đề | Không có | Thêm "Còn lần gần nhất bạn ghi vội một việc mình phải làm thì sao?" | P1 kể lưu bài để đọc, P2 kể ghi chú bài học: đều là ghi chú kiến thức, không phải việc cần làm có hạn |
+| Big 3 câu 1 | "…Có lúc nào bạn chép lại, ghim lên hay dùng mẹo riêng không?" | Bỏ vế này, chỉ hỏi mở "bạn đã làm những gì để tìm lại và theo dõi nó?" | Liệt kê sẵn đáp án là dẫn dắt. P1 (00:47, 01:27) và P3 (02:00) đều bị gợi ý sẵn cách làm |
+| Big 3 câu 2 | "Nếu chưa thì nhờ đâu bạn không bị sót?" | "Nếu chưa, lần gần nhất bạn có một việc quan trọng phải nhớ là việc gì? Bạn đã làm gì để không quên?" | P2 (00:55) trả lời chung "cái gì quan trọng thì mình cũng sắp xếp hết rồi", không có ví dụ cụ thể |
+| Probe khi user kể việc bị quên | Không có | Thêm "Việc đó bạn có ghi lại không? Ai giao cho bạn?" | P3 (03:14) kể quên việc nhóm trưởng giao nhưng không rõ việc đó có nằm trong ghi chú. Cần kiểm tra thêm actor "người nhận việc từ người khác" |
+| Probe khi user nói ghi chú bị trôi, bị lẫn | Không có | Thêm "Lần gần nhất bạn lướt mà không tìm thấy là khi nào? Lúc đó bạn làm gì?" | P1 (02:45) nhắc tin nhắn "trôi dần" nhưng không được đào tiếp |
+| Big 3 câu 3 | "…Có loại ghi chú nào bạn lưu xong rồi gần như không mở lại không?" | "…Lúc đó bạn tìm mất bao lâu? Ghi chú gần nhất bạn đã ghi mà chưa mở lại là gì?" | Vế cũ hỏi thói quen chung. P2 (01:49 đến 02:07) không đưa ra được ví dụ cụ thể |
+| Lưu ý cho interviewer | Không có | Không hỏi ý kiến ("có bất tiện không?"), không đưa sẵn lựa chọn ("lâu lâu hay thỉnh thoảng?"), hỏi một câu một lần. Sau khi bấm ghi, hỏi lại câu đồng ý ghi âm một lần | P3 (02:31, 04:30, 04:43) và P2 (00:24, 01:14) có câu hỏi ý kiến hoặc đưa sẵn lựa chọn. Bản ghi của P2 và P3 không lưu câu đồng ý |
 
 ### Big 3
 
@@ -86,21 +90,27 @@ Gợi ý cần kiểm chứng qua phỏng vấn, chỉ áp dụng nếu buổi p
 ### Recruitment check
 > *"Trong 7 ngày gần đây, có lần nào bạn đang bận nên ghi vội một việc cần làm, bằng chữ, chụp ảnh, ghi âm hay tự nhắn cho mình, rồi sau đó phải mở ra tìm lại không?"*
 
-Nếu trả lời "Không": báo giảng viên để đổi cặp.
+Nếu trả lời "Không": báo giảng viên để đổi cặp. Hỏi riêng câu này, không gộp với story opener.
 
 ### Lời mở đầu
 > *"Chào [Tên], mình đang tìm hiểu cách mọi người lưu và nhớ các việc cần làm trong ngày. Buổi nói chuyện khoảng 15 phút, không phải để kiểm tra hay giới thiệu sản phẩm gì, và không có câu trả lời đúng sai. Mình chỉ muốn nghe vài chuyện thật gần đây của bạn. Bạn cho mình ghi âm để ghi chép cho chính xác nhé?"*
 
+Chỉ bấm ghi sau khi họ đồng ý. Bấm xong, hỏi lại một lần để bản ghi có câu đồng ý.
+
 ### Story opener
 > *"Bạn kể mình nghe lần gần nhất bạn ghi vội một việc cần làm (bằng chữ, ảnh chụp hay ghi âm) rồi sau đó phải tìm lại nó nhé. Lúc đó bạn đang làm gì, và chuyện diễn ra thế nào?"*
+
+Probe ngay sau đó: *"Hôm đó là ngày nào?"*
+
+Nếu user kể ghi chú kiến thức (bài để đọc, ý bài học) thay vì việc cần làm: *"Còn lần gần nhất bạn ghi vội một việc mình phải làm thì sao?"*
 
 ### Big 3 Questions
 
 | # | Câu hỏi |
 | :-: | :--- |
-| 1 | *"Từ lúc lưu thông tin đó đến lúc làm xong (hoặc nhớ ra để làm), bạn đã làm những gì để tìm lại và theo dõi nó? Có lúc nào bạn chép lại, ghim lên hay dùng mẹo riêng không?"* |
-| 2 | *"Mấy tuần gần đây, có lần nào bạn sót hoặc làm trễ một việc vì đã lưu vội như vậy không? Nếu có thì hậu quả lúc đó thế nào? Nếu chưa thì nhờ đâu bạn không bị sót?"* |
-| 3 | *"Lần gần nhất bạn tự mở lại những thứ đã ghi vội trong ngày là lúc nào, và vì sao lúc đó bạn mở? Có loại ghi chú nào bạn lưu xong rồi gần như không mở lại không?"* |
+| 1 | *"Từ lúc lưu thông tin đó đến lúc làm xong (hoặc nhớ ra để làm), bạn đã làm những gì để tìm lại và theo dõi nó?"* |
+| 2 | *"Mấy tuần gần đây, có lần nào bạn sót hoặc làm trễ một việc vì đã lưu vội như vậy không? Nếu có thì hậu quả lúc đó thế nào?"* Nếu chưa: *"Lần gần nhất bạn có một việc quan trọng phải nhớ là việc gì? Bạn đã làm gì để không quên?"* |
+| 3 | *"Lần gần nhất bạn tự mở lại những thứ đã ghi vội trong ngày là lúc nào, và vì sao lúc đó bạn mở? Lúc đó bạn tìm mất bao lâu? Ghi chú gần nhất bạn đã ghi mà chưa mở lại là gì?"* |
 
 ### Probe bank
 - *"Lúc đó chuyện gì xảy ra tiếp theo?"*
@@ -110,6 +120,10 @@ Nếu trả lời "Không": báo giảng viên để đổi cặp.
 - *"Bạn đã thử cách nào khác chưa?"*
 - *"Việc đó kéo theo hậu quả gì?"*
 - *"Lần gần nhất trước đó là khi nào?"*
+- *"Việc đó bạn có ghi lại không? Ai giao cho bạn?"* (khi user kể một việc bị quên)
+- *"Lần gần nhất bạn lướt mà không tìm thấy là khi nào? Lúc đó bạn làm gì?"* (khi user nói ghi chú bị trôi, bị lẫn)
+
+Lưu ý: không hỏi ý kiến ("có bất tiện không?"), không đưa sẵn lựa chọn trả lời, hỏi một câu một lần.
 
 ### Ba phản xạ khi data bắt đầu lệch
 
@@ -129,7 +143,7 @@ Interview Record: [interview/2A202603474-notes.md](interview/2A202603474-notes.m
    Câu "lần gần nhất mà bạn mở lại những thứ đấy là lúc nào và lúc đấy lý do tại sao" (02:54). P1 kể được lúc mở lại và lý do: rảnh, chợt nhớ còn mấy bài đã gửi mà chưa đọc. Câu "tại sao bạn lại chọn cái cách ghi đấy" (00:47) cũng giúp P1 nói rõ lý do chọn tự share cho mình: share trong cùng app thì xong luôn, không phải copy link sang app khác.
 
 2. Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?
-    phương án "copy link dán vào note" (00:47), cách tìm lại "mở messenger xong rồi tìm cái tin nhắn" (01:07), và "đặt một cái reminder" (01:27). Ở 01:07, P1 chỉ đáp "Đúng rồi", nên đó là lời của mình chứ không phải hành vi P1 tự kể. Mình cũng gộp câu sàng lọc với câu mở chuyện. Khi P1 kể chuyện lưu bài để đọc sau, không phải việc cần làm, mình không kéo lại về một lần lưu việc cần làm. Mình không hỏi ngày giờ cụ thể, hỏi tần suất chung chung ở 01:46, bỏ lỡ tín hiệu "trôi dần" ở 02:45, hỏi giả định ở 03:14 và quên xin liên lạc cho Ngày 19. Lần sau mình sẽ hỏi mở, để user tự kể từng bước, và neo vào một lần có ngày cụ thể.
+   Mình đã tự nói ra thay cho P1 ba lần: phương án "copy link dán vào note" (00:47), cách tìm lại "mở messenger xong rồi tìm cái tin nhắn" (01:07), và "đặt một cái reminder" (01:27). Ở 01:07, P1 chỉ đáp "Đúng rồi", nên đó là lời của mình chứ không phải hành vi P1 tự kể. Mình cũng gộp câu sàng lọc với câu mở chuyện. Khi P1 kể chuyện lưu bài để đọc sau, không phải việc cần làm, mình không kéo lại về một lần lưu việc cần làm. Mình không hỏi ngày giờ cụ thể, hỏi tần suất chung chung ở 01:46, bỏ lỡ tín hiệu "trôi dần" ở 02:45, hỏi giả định ở 03:14 và quên xin liên lạc cho Ngày 19. Lần sau mình sẽ hỏi mở, để user tự kể từng bước, và neo vào một lần có ngày cụ thể.
 
 3. Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?
    - Tách câu sàng lọc khỏi story opener. Thêm một câu kéo lại khi user kể chuyện không phải việc cần làm: "Còn lần gần nhất bạn ghi vội một việc mình phải làm thì sao?"
@@ -138,32 +152,42 @@ Interview Record: [interview/2A202603474-notes.md](interview/2A202603474-notes.m
 
 ### Đinh Lê Thịnh (2A202603953)
 
-1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?**
+Interview Record: [interview/2A202603953-notes.md](interview/2A202603953-notes.md)
 
-   Mình nhận ra việc có ghi chú rồi quên chưa đủ để kết luận người dùng gặp vấn đề sót việc. P2 nói “cái gì quan trọng thì mình cũng sắp xếp hết rồi”, còn phần quên được kể là vài ý trong bài học. Điều này khiến mình nghiêng về B: người dùng có thể đã có cách giữ những thông tin quan trọng, còn ghi chú bị quên chưa chắc gây hậu quả đáng kể. Tuy nhiên, mình chưa hỏi được một việc cụ thể và chưa biết cách sắp xếp thực tế, nên đây chỉ là dấu hiệu cần kiểm tra tiếp, chưa đủ xác nhận B hay bác bỏ A. Mình cũng cần phân biệt ghi chú kiến thức với ghi chú chứa việc cần làm có hạn.
+1. Câu hỏi nào đã giúp user kể một tình huống cụ thể?
+   Câu "cái lần gần nhất mà bạn tự mở lại những thứ mà bạn ghi vội là lúc nào?" (01:33) giúp P2 nhắc đến việc mở lại bài học hôm trước. Đây là chỗ gần với tình huống cụ thể nhất, nhưng mình chưa hỏi tiếp đó là bài nào, đã ghi ở đâu, vì sao mở lại và mất bao lâu để tìm. Qua buổi này mình cũng nhận ra: có ghi chú rồi quên chưa đủ để kết luận người dùng gặp vấn đề sót việc. P2 nói "cái gì quan trọng thì mình cũng sắp xếp hết rồi" (00:55), còn phần quên được kể là vài ý trong bài học. Điều này nghiêng về B nhưng chưa đủ để xác nhận B hay bác bỏ A.
 
-2. **Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?**
+2. Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?
+   Mình chưa sàng lọc đúng người: đáng lẽ phải xác nhận P2 đã thực sự ghi vội một việc cần làm rồi phải tìm lại trong 7 ngày gần đây. Mình đã đưa sẵn hai hướng trả lời trong câu "bạn có hay tìm lại nó hay là thường sẽ quên luôn" (00:24). Câu hỏi về tác động "nguy hiểm" (01:14) có nguy cơ khiến người dùng tìm một hậu quả lớn hơn thực tế. Tín hiệu mình bỏ lỡ là việc P2 để thông tin quan trọng ở "một chỗ đặc biệt" (00:41): đáng lẽ cần hỏi một ví dụ gần nhất để hiểu cách họ đang tự giải quyết. Khi P2 không nhớ ghi chú đã bỏ quên, mình lại tự giải thích thay P2 (02:24) thay vì chuyển sang hỏi một ghi chú gần đây còn nhớ được. Bản ghi cũng không lưu đoạn mở đầu và câu đồng ý ghi âm.
 
-   Câu “cái lần gần nhất mà bạn tự mở lại những thứ mà bạn ghi vội là lúc nào?” giúp P2 nhắc đến việc mở lại bài học hôm trước. Đây là chỗ gần với tình huống cụ thể nhất, nhưng mình chưa hỏi tiếp đó là bài nào, đã ghi ở đâu, vì sao mở lại và mất bao lâu để tìm. Mình đã đưa sẵn hai hướng trả lời trong câu “bạn có hay tìm lại nó hay là thường sẽ quên luôn”; câu hỏi về tác động “nguy hiểm hơn” cũng có nguy cơ khiến người dùng tìm một hậu quả lớn hơn thực tế. Tín hiệu mình bỏ lỡ là việc P2 để thông tin quan trọng ở “một chỗ đặc biệt”: đáng lẽ cần hỏi một ví dụ gần nhất để hiểu cách họ đang tự giải quyết. Khi P2 không nhớ ghi chú đã bỏ quên, mình lại tự giải thích thay vì chuyển sang hỏi một ghi chú gần đây còn nhớ được.
-
-3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?**
-
-   Mình sẽ sàng lọc người đã thực sự ghi vội một việc cần làm khi đang bận rồi phải tìm lại trong 7 ngày gần đây, thay vì chỉ dựa vào việc họ có thói quen ghi chú. Với P2, mình sẽ hỏi: “Lần gần nhất bạn để riêng một việc quan trọng là việc gì? Hôm đó bạn ghi ở đâu, rồi làm thế nào để nhớ và xử lý đúng lúc?” Sau đó lần theo các bước bằng “Chuyện gì xảy ra tiếp theo?”, “Bạn mất bao lâu để tìm?” và “Việc đó cuối cùng có làm kịp không?”. Nếu có quên hoặc trễ, mình sẽ hỏi ai bị ảnh hưởng và họ đã làm gì để khắc phục; nếu không, mình sẽ tìm hiểu cách hiện tại giúp họ tránh sót. Mình sẽ ghi cả bằng chứng trái giả thuyết và chỉ kết luận trong phạm vi những tình huống đã nghe, không coi lời khen hay ý định dùng là bằng chứng, cũng không kết luận “đã validated” từ vài cuộc phỏng vấn.
-
-   Căn cứ: [Interview Record của buổi phỏng vấn](interview/2A202603953-notes.md).
+3. Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?
+   - Big 3 câu 2: thay vế "nếu chưa thì nhờ đâu bạn không bị sót" bằng "lần gần nhất bạn có một việc quan trọng phải nhớ là việc gì? Bạn đã làm gì để không quên?", vì P2 trả lời chung "sắp xếp hết rồi" mà không có ví dụ.
+   - Big 3 câu 3: bỏ vế hỏi thói quen chung "có loại ghi chú nào gần như không mở lại", thay bằng hỏi ghi chú gần nhất chưa mở lại, vì P2 không đưa ra được ví dụ.
+   - Thêm câu kéo lại khi user kể ghi chú kiến thức thay vì việc cần làm, vì P2 chủ yếu kể về ghi chú bài học.
 
 ### Lê Quân Bảo (2A202603888)
+
+Interview Record: [interview/2A202603888-notes.md](interview/2A202603888-notes.md)
+
 1. Câu hỏi nào đã giúp user kể một tình huống cụ thể?
+   Story opener "kể cho mình nghe lần gần nhất mà bạn ghi một việc mình cần làm" (00:41) giúp P3 kể ngay một lần cụ thể: note lại góp ý của mentor về một feature trong dự án, ghi vào Notepad trên máy tính (00:51, 01:43). Câu "mấy tuần gần đây có lần nào bạn sót hoặc trễ một việc mà bạn đã lưu không" (02:53) mở ra sự cố rõ nhất của buổi: P3 quên việc cải thiện UI mà nhóm trưởng giao, "phải vài ngày sau nhóm trưởng nhắc" mới nhớ ra và bị mắng (03:14 đến 03:31). Câu vét cuối buổi (04:48) cũng hiệu quả, vì P3 tự nói thêm điều mình chưa hỏi.
+
 2. Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?
+   Mình dẫn dắt khá nhiều. Ở 02:00, mình hỏi dồn ba câu có/không một lúc thay vì một câu mở "rồi sau đó bạn làm gì?". Ở 02:16, mình nói "tình trạng này mình cũng gặp", dễ khiến P3 nói theo. Ở 02:31 và 04:43, mình hỏi ý kiến "bạn có thấy bất tiện không?", nên câu trả lời "có" không phải evidence. Ở 03:41, mình gợi sẵn "bạn phải làm gấp để sửa lại đúng không?", và P3 chỉ đáp "đúng rồi". Ở 04:30, mình hỏi tần suất chung chung và đưa sẵn ba lựa chọn. Mình cũng bỏ lỡ hai tín hiệu: không hỏi "hôm đó là ngày nào" để neo câu chuyện, và không hỏi việc UI có nằm trong ghi chú hay không, mà đây là chỗ nối giữa sự cố và giả thuyết. Khi P3 đề xuất muốn có checklist tự nhắc (05:00), mình không dùng phản xạ Dig. Ngoài ra, mình xin ghi âm trước khi bấm máy nên bản ghi không lưu câu đồng ý. Lần sau mình sẽ hỏi lại một lần ngay sau khi bấm ghi.
+
 3. Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?
+   - Big 3 câu 1: bỏ vế "có lúc nào bạn chép lại, ghim lên hay dùng mẹo riêng không?", vì liệt kê sẵn đáp án là dẫn dắt. Cả mình và Văn đều bị cuốn vào việc gợi ý cách làm cho user.
+   - Thêm probe ngay sau story opener: "Hôm đó là ngày nào?", vì cả ba buổi phỏng vấn đều không neo được câu chuyện vào một ngày cụ thể.
+   - Thêm probe khi user kể việc bị quên: "Việc đó bạn có ghi lại không? Ai giao cho bạn?". Sự cố của P3 là việc do nhóm trưởng giao, nên nhóm cần kiểm tra thêm actor "người nhận việc từ người khác".
 
 ## 5. AI Support Log
 
 | Ai dùng | AI giúp gì | Điểm sai hoặc hời hợt | Nhóm đã tự sửa thế nào |
 | :--- | :--- | :--- | :--- |
-| [Tên thành viên] | Viết lại câu chữ Chặng 1 và Chặng 2 cho rõ hơn (tách câu dài, bỏ từ đệm). Nội dung giả thuyết và câu hỏi do nhóm viết | AI đổi nghĩa 2 chỗ: "estimate" thành "hạn chót dự đoán", và viết lại Parking Lot #4 | [Nhóm ghi đã giữ hay sửa lại] |
-| [Tên thành viên] | Rà câu hỏi dẫn dắt trong guide, chỉ ra 2 câu chưa neo vào "lần gần nhất" | | [Nhóm ghi đã xử lý thế nào] |
-| [Tên thành viên] | Dựng khung repo, khung Interview Record và Practice Reflection. AI không tạo interview data hay quote | | |
+| Cả team | Viết lại câu chữ Chặng 1 và Chặng 2 cho rõ hơn (tách câu dài, bỏ từ đệm). Nội dung giả thuyết và câu hỏi do nhóm viết | AI đổi nghĩa 2 chỗ: "estimate" thành "hạn chót dự đoán", và viết lại Parking Lot #4 | [Nhóm ghi đã giữ hay sửa lại 2 chỗ này] |
+| Cả team | Rà câu hỏi dẫn dắt trong guide, chỉ ra 2 câu chưa neo vào "lần gần nhất" | | Nhóm chờ phỏng vấn xong mới sửa. Cả 2 câu (Big 3 câu 2 và câu 3) đã được sửa trong guide phiên bản cuối, dựa trên buổi phỏng vấn P2 |
+| Cả team | Dựng khung repo, khung Interview Record và Practice Reflection. AI không tạo interview data hay quote | | |
 | Đinh Lê Thịnh | Nhờ AI tổng hợp note và soạn bản nháp reflection cá nhân từ transcript đã cung cấp | Nhãn diễn giả trong transcript không chuẩn; một số câu không rõ nghĩa, thiếu mốc thời gian chi tiết | Đã kiểm tra file và phân vai theo mạch hỏi–đáp. Reflection bám lời kể đã ghi, tách nhận định khỏi bằng chứng; các chỗ chưa rõ được giữ là giới hạn, không bổ sung sự kiện hay kết luận đã xác nhận giả thuyết |
 | Nguyễn Thế Văn | Trích lời P1 từ transcript vào Interview Record kèm mốc thời gian, nháp cột diễn giải, liệt kê các chỗ hỏi dẫn dắt. | | Văn nghe lại bản ghi, sửa thông tin consent, tiêu chí tuyển, thời lượng và ghi chú Chặng 4. |
+| Lê Quân Bảo | Chép lời tự động bản ghi phỏng vấn P3 và gợi ý sắp xếp trích dẫn vào Interview Record, chỉ ra các chỗ hỏi dẫn dắt | Bản chép lời sai một số chữ ("nốt" thành "note", "shop" thành "sót"). AI không tạo quote hay reflection | Bảo nghe lại bản ghi để đối chiếu trích dẫn và mốc thời gian |
 | | | | |
